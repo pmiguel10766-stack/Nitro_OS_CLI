@@ -3,7 +3,7 @@
 -- Se nao existe, baixa o boot.lua deste repositorio do GitHub e grava no disco.
 -- Funciona com a BIOS padrao do OpenComputers (nao precisa de EEPROM propria).
 -- Erros aparecem em texto vermelho com codigo MX-xxx. Enter reinicia.
-local BASE = "https://raw.githubusercontent.com/pmiguel10766-stack/Atualizar_Nitro_OS/main/"
+local BASE = "https://raw.githubusercontent.com/pmiguel10766-stack/Nitro_OS_CLI/main/"
 local BOOT_URL = BASE .. "nitro/boot.lua"
 local BOOT = "/nitro/boot.lua"
 local FAILS = "/nitro/falhas.txt"
